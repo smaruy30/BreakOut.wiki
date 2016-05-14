@@ -12,3 +12,15 @@ Welcome to the BreakOut wiki!
 
 * main camera
 ![main camera](https://github.com/smaruy30/BreakOut/blob/master/wiki/img/2-1.png).
+
+* directional light
+![directional light](https://github.com/smaruy30/BreakOut/blob/master/wiki/img/2-2.png).
+
+* background
+![background](https://github.com/smaruy30/BreakOut/blob/master/wiki/img/2-3.png).
+
+* background material
+![background material](https://github.com/smaruy30/BreakOut/blob/master/wiki/img/2-4.png).
+
+* ball
+![ball](https://github.com/smaruy30/BreakOut/blob/master/wiki/img/2-5.png).
